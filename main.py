@@ -103,9 +103,9 @@ def run_bot():
         logger.info("   Real money is at risk. Ensure strategy is validated.")
         logger.info("🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴🔴")
 
-    if not is_weekday():
-        logger.info("Today is a weekend. Markets are closed. Exiting.")
-        return
+    # if not is_weekday():
+    #     logger.info("Today is a weekend. Markets are closed. Exiting.")
+    #     return
 
     # ── Initialise components ──────────────────────────────
     try:

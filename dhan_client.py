@@ -4,7 +4,7 @@ Handles authentication and provides clean methods for market data and orders.
 """
 
 import logging
-from dhanhq import DhanContext, dhanhq
+from dhanhq import dhanhq
 
 import config
 
@@ -15,8 +15,7 @@ class DhanClient:
     """Thin wrapper around the official dhanhq SDK."""
 
     def __init__(self):
-        self.context = DhanContext(config.DHAN_CLIENT_ID, config.DHAN_ACCESS_TOKEN)
-        self.dhan    = dhanhq(self.context)
+        self.dhan    = dhanhq(config.DHAN_CLIENT_ID, config.DHAN_ACCESS_TOKEN)
         logger.info("Dhan client initialized for client_id=%s", config.DHAN_CLIENT_ID)
 
     # ──────────────────────────────────────────────
