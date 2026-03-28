@@ -1,0 +1,36 @@
+{
+  // Use the virtual environment inside the project
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+
+  // Formatting
+  "editor.formatOnSave": true,
+  "editor.rulers": [100],
+  "[python]": {
+    "editor.defaultFormatter": "ms-python.autopep8",
+    "editor.formatOnSave": true
+  },
+
+  // Show .env file contents (but keep it out of git)
+  "files.associations": {
+    ".env": "dotenv",
+    ".env.example": "dotenv"
+  },
+
+  // Exclude clutter from file explorer
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/.eggs": true,
+    "**/dist": true,
+    "**/build": true
+  },
+
+  // Test discovery
+  "python.testing.pytestEnabled": true,
+  "python.testing.pytestArgs": ["tests"],
+
+  // Linting
+  "python.linting.enabled": true,
+  "python.linting.flake8Enabled": true,
+  "python.linting.flake8Args": ["--max-line-length=100"]
+}
